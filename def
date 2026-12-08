@@ -616,12 +616,35 @@
     },
     {
       "cell_type": "code",
-      "source": [],
+      "source": [
+        "z = int(input())\n",
+        "\n",
+        "def transformar():\n",
+        "  process1 = 2*z\n",
+        "  process2 = int(process1) * 2\n",
+        "  print(process2)\n",
+        "\n",
+        "transformar()\n",
+        "\n"
+      ],
       "metadata": {
-        "id": "QXa4rpk6UzJ4"
+        "id": "QXa4rpk6UzJ4",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "843e9e23-3fc4-4172-d4ce-52f38bb85e17"
       },
-      "execution_count": 4,
-      "outputs": []
+      "execution_count": 11,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "2\n",
+            "8\n"
+          ]
+        }
+      ]
     }
   ]
 }
