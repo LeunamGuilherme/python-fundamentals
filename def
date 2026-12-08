@@ -562,12 +562,57 @@
     },
     {
       "cell_type": "code",
-      "source": [],
+      "source": [
+        "n = int(input())\n",
+        "\n",
+        "for i in range(n):\n",
+        "    x = int(input())\n",
+        "\n",
+        "    if x == 0:\n",
+        "        print(\"NULL\")\n",
+        "    else:\n",
+        "        # 1. Descubra se é par (\"EVEN\") ou ímpar (\"ODD\")\n",
+        "        if x % 2 == 0:\n",
+        "            parity = \"EVEN\"\n",
+        "        else:\n",
+        "            parity = \"ODD\"\n",
+        "\n",
+        "        # 2. Descubra se é positivo (\"POSITIVE\") ou negativo (\"NEGATIVE\")\n",
+        "        if x > 0:\n",
+        "            sign = \"POSITIVE\"\n",
+        "        else:\n",
+        "            sign = \"NEGATIVE\"\n",
+        "\n",
+        "        # 3. Imprima as duas palavras separadas por um espaço\n",
+        "        print(f\"{parity} {sign}\")"
+      ],
       "metadata": {
-        "id": "2ZeHRh_fRiK3"
+        "id": "2ZeHRh_fRiK3",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "2b014e19-8fcf-44df-f2bd-8f6a364ae5a3"
       },
-      "execution_count": null,
-      "outputs": []
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "5\n",
+            "4\n",
+            "EVEN POSITIVE\n",
+            "5\n",
+            "ODD POSITIVE\n",
+            "4\n",
+            "EVEN POSITIVE\n",
+            "4\n",
+            "EVEN POSITIVE\n",
+            "-1\n",
+            "ODD NEGATIVE\n"
+          ]
+        }
+      ]
     },
     {
       "cell_type": "code",
@@ -575,7 +620,7 @@
       "metadata": {
         "id": "QXa4rpk6UzJ4"
       },
-      "execution_count": null,
+      "execution_count": 4,
       "outputs": []
     }
   ]
